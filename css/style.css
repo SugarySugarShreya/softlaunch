@@ -2001,3 +2001,49 @@ footer small {
     }
 
 }
+
+/* ===== MOBILE HOTFIX ===== */
+@media screen and (max-width:768px){
+html,body{overflow-x:hidden!important;width:100%!important;}
+*{max-width:100%;}
+section,.hero,.collections-section,.feature-section,.lookbook-section,.reviews-section,.commission-section,.process-section{
+padding-left:20px!important;
+padding-right:20px!important;
+}
+.collections-grid,
+.process-grid,
+.reviews-grid,
+.lookbook-grid{
+display:grid!important;
+grid-template-columns:1fr!important;
+}
+.collection-card,
+.process-card,
+.review-card,
+.lookbook-card{
+width:100%!important;
+min-width:0!important;
+}
+.feature,
+.feature-row,
+.commission-card{
+display:grid!important;
+grid-template-columns:1fr!important;
+}
+.feature-image,
+.feature-text,
+.logo-box,
+.commission-image,
+.commission-text{
+width:100%!important;
+}
+.feature-image img,
+.logo-box img,
+.image-box img{
+width:100%!important;
+height:auto!important;
+object-fit:contain!important;
+}
+h1{font-size:42px!important;}
+h2{font-size:34px!important;}
+}
