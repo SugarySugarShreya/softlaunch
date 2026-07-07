@@ -509,26 +509,21 @@ nav.scrolled {
 
 /* Grid */
 
-.collections-grid {
+.collections-grid{
 
-    position: relative;
+    display:grid;
 
-    z-index: 2;
+    grid-template-columns:repeat(3,1fr);
 
-    display: grid;
-
-    grid-template-columns: repeat(3, 1fr);
-
-    gap: 28px;
+    gap:28px;
 
 }
-
 /* ===================================
             COLLECTION CARD
 =================================== */
 
 .collection-card {
-
+    width: 100%;
     background: #111111;
 
     border: 1px solid rgba(255, 255, 255, .06);
@@ -551,17 +546,18 @@ nav.scrolled {
 
 }
 
-.collection-card:hover{
+.collection-card:hover {
 
-transform:translateY(-14px);
+    transform: translateY(-14px);
 
-border-color:rgba(212,175,55,.45);
+    border-color: rgba(212, 175, 55, .45);
 
-box-shadow:
-0 25px 70px rgba(0,0,0,.45),
-0 0 45px rgba(212,175,55,.08);
+    box-shadow:
+        0 25px 70px rgba(0, 0, 0, .45),
+        0 0 45px rgba(212, 175, 55, .08);
 
 }
+
 /* ======================================
         CARD SCROLL ANIMATION
 ====================================== */
@@ -620,21 +616,21 @@ box-shadow:
 
 /* IMAGE */
 
-.image-box{
+.image-box {
 
-height:300px;
+    height: 260px;
 
-display:flex;
+    display: flex;
 
-justify-content:center;
+    justify-content: center;
 
-align-items:center;
+    align-items: center;
 
-overflow:hidden;
+    overflow: hidden;
 
-background:#181818;
+    background: #181818;
 
-border-radius:22px;
+    border-radius: 22px;
 
 }
 
@@ -1010,7 +1006,7 @@ border-radius:22px;
 
 .feature-image::after {
 
-   
+
 
     position: absolute;
 
@@ -1909,20 +1905,99 @@ footer small {
 
 }
 
-#frames-card .image-box{
+#frames-card .image-box {
 
-    height:380px !important;
+    height: 380px !important;
 
 }
 
-#frames-card .image-box img{
+#frames-card .image-box img {
 
-    width:100% !important;
+    width: 100% !important;
 
-    height:100% !important;
+    height: 100% !important;
 
-    object-fit:contain !important;
+    object-fit: contain !important;
 
-    padding:20px !important;
+    padding: 20px !important;
+
+}
+
+/* ==========================================
+            MOBILE RESPONSIVE
+========================================== */
+@media screen and (max-width:1024px){
+
+    .collections-grid{
+
+        grid-template-columns:repeat(2,1fr);
+
+    }
+
+}@media screen and (max-width:768px){
+
+    nav{
+        padding:15px 20px;
+    }
+
+    .menu{
+        display:none;
+    }
+
+    .hero{
+        padding:120px 20px 80px;
+    }
+
+    .circle{
+        width:220px;
+        height:220px;
+    }
+
+    .collections-section{
+        padding:100px 20px;
+    }
+
+    .collections-grid{
+        grid-template-columns:1fr !important;
+        gap: 28px;
+    }
+
+    .collection-card{
+        width:100%;
+    }
+
+    .image-box{
+        height:260px;
+    }
+
+    .image-box img{
+        object-fit:contain;
+    }
+
+    .feature{
+        grid-template-columns:1fr;
+        gap:30px;
+    }
+
+    .feature-row{
+        grid-template-columns:1fr;
+    }
+
+    .commission-card{
+        grid-template-columns:1fr;
+        gap:40px;
+        text-align:center;
+    }
+
+    .process-grid,
+    .reviews-grid,
+    .lookbook-grid{
+        grid-template-columns:1fr;
+    }
+
+    h1,h2{
+        font-size:36px;
+        line-height:1.1;
+    }
 
 }
